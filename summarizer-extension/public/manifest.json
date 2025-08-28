@@ -1,0 +1,17 @@
+{
+    "manifest_version": 3,
+    "version": "1.1",
+    "name": "Sumarizer AI",
+    "action": {
+        "default_popup": "index.html",
+        "default_icon": "summarizer_logo.png"
+    },
+    "permissions": [
+        "scripting",
+        "activeTab"
+    ],
+    "host_permissions": [
+        "http://*/*",
+        "https://*/*"
+    ]
+}
